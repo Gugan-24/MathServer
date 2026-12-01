@@ -227,10 +227,9 @@ urlpatterns = [
 ```
 
 ## SERVER SIDE PROCESSING:
-![alt text](<../Screenshot 2026-12-01 184516.png>)
-
+MathServer/Screenshot 2026-12-01 184516.png![alt text](<Screenshot 2026-12-01 184516.png>)
 ## HOMEPAGE:
-![alt text](<../Screenshot 2026-12-01 184441.png>)
+![MathServer/Screenshot 2026-12-01 184441.png](<Screenshot 2026-12-01 184441.png>)
 
 ## RESULT:
 The program for performing server side processing is completed successfully.
